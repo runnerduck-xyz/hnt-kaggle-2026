@@ -1,0 +1,51 @@
+== category macro-F1 (raw argmax), per fold and pooled over [0, 4]
+arm    fold0  fold4  pooled
+mil    0.4989  0.3815  0.4291
+A      0.4989  0.3815  0.4291
+B      0.5250  0.4622  0.4956
+C      0.5177  0.4138  0.4603
+
+== paired deltas (category macro-F1)
+A - mil: per fold +0.0000 +0.0000; pooled +0.0000; group bootstrap mean +0.0000 [+0.0000, +0.0000] P(gain) 0.00
+B - A: per fold +0.0261 +0.0807; pooled +0.0664; group bootstrap mean +0.0591 [-0.0255, +0.1428] P(gain) 0.86
+C - B: per fold -0.0073 -0.0484; pooled -0.0352; group bootstrap mean -0.0340 [-0.0724, +0.0026] P(gain) 0.07
+C - A: per fold +0.0188 +0.0323; pooled +0.0312; group bootstrap mean +0.0277 [-0.0481, +0.1018] P(gain) 0.70
+
+== per-class AP and F1 (priority topics, then tiny-support classes), per fold
+news_politics        | f0 mil:0.722/0.67 A:0.722/0.67 B:0.658/0.62 C:0.626/0.58 | f4 mil:0.698/0.50 A:0.698/0.50 B:0.615/0.48 C:0.618/0.54
+nonprofits_activism  | f0 mil:0.528/0.45 A:0.528/0.45 B:0.548/0.54 C:0.516/0.53 | f4 mil:0.253/0.26 A:0.253/0.26 B:0.142/0.17 C:0.141/0.15
+sports               | f0 mil:0.748/0.73 A:0.748/0.73 B:0.675/0.67 C:0.639/0.67 | f4 mil:0.475/0.36 A:0.475/0.36 B:0.551/0.67 C:0.595/0.46
+howto_style          | f0 mil:0.059/0.00 A:0.059/0.00 B:0.265/0.00 C:0.262/0.00 | f4 mil:0.110/0.00 A:0.110/0.00 B:0.174/0.40 C:0.108/0.00
+entertainment        | f0 mil:0.717/0.58 A:0.717/0.58 B:0.770/0.67 C:0.786/0.64 | f4 mil:0.611/0.57 A:0.611/0.57 B:0.536/0.51 C:0.536/0.48
+travel_events        | f0 mil:0.833/0.00 A:0.833/0.00 B:0.700/0.67 C:0.833/0.67 | f4 mil:nan/0.00 A:nan/0.00 B:nan/0.00 C:nan/0.00   (tiny support)
+comedy               | f0 mil:nan/0.00 A:nan/0.00 B:nan/0.00 C:nan/0.00 | f4 mil:0.024/0.00 A:0.024/0.00 B:0.006/0.00 C:0.016/0.00   (tiny support)
+mean AP change over priority topics B-A fold 0: +0.0284  (news_p -0.064, nonpro +0.019, sports -0.073, howto_ +0.206, entert +0.053)
+mean AP change over priority topics B-A fold 4: -0.0257  (news_p -0.083, nonpro -0.110, sports +0.077, howto_ +0.064, entert -0.076)
+mean AP change over priority topics C-B fold 0: -0.0175  (news_p -0.032, nonpro -0.031, sports -0.036, howto_ -0.003, entert +0.016)
+mean AP change over priority topics C-B fold 4: -0.0041  (news_p +0.003, nonpro -0.002, sports +0.044, howto_ -0.066, entert +0.001)
+mean AP change over priority topics C-A fold 0: +0.0108  (news_p -0.096, nonpro -0.012, sports -0.109, howto_ +0.203, entert +0.069)
+mean AP change over priority topics C-A fold 4: -0.0297  (news_p -0.080, nonpro -0.112, sports +0.120, howto_ -0.002, entert -0.075)
+
+== official category macro-F1 (bench.macro_f1_multilabel, union of true and predicted labels)
+decoders fixed before the pilot: D0 = one label by argmax; D1 = S7c rule, argmax(log_softmax - 0.2 * log training-fold prior)
+fold 0: S7c blend category 0.6467 (its tau was tuned on all OOF, in-sample reference only)
+fold 4: S7c blend category 0.4222 (its tau was tuned on all OOF, in-sample reference only)
+arm   fold  D0 argmax  D1 S7c-rule  blend cat  blend total
+mil      0     0.4989     0.5600     0.6467     0.7637
+A        0     0.4989     0.5600     0.6467     0.7637
+B        0     0.5250     0.5265     0.6470     0.7639
+C        0     0.5177     0.5573     0.6548     0.7686
+mil      4     0.3815     0.3804     0.4222     0.5343
+A        4     0.3815     0.3804     0.4222     0.5343
+B        4     0.4622     0.4413     0.4219     0.5341
+C        4     0.4138     0.3920     0.4085     0.5261
+
+== group-identity probe (logistic regression on frozen clip embeddings, 800-clip training sample)
+fold 0 A: 510 clips in 51 groups; probe acc 0.678 (majority 0.071)
+fold 0 B: 510 clips in 51 groups; probe acc 0.582 (majority 0.071)
+fold 0 C: 510 clips in 51 groups; probe acc 0.557 (majority 0.071)
+fold 0 C head training-batch group acc by step: 500:0.08(lam 0.0), 1000:0.16(lam 0.0), 1500:0.20(lam 0.0), 2000:0.23(lam 0.0), 2500:0.26(lam 0.05), 3000:0.25(lam 0.1), 3500:0.27(lam 0.1), 4000:0.27(lam 0.1), 4500:0.28(lam 0.1), 5000:0.31(lam 0.1), 5500:0.31(lam 0.1), 6000:0.34(lam 0.1)
+fold 4 A: 506 clips in 52 groups; probe acc 0.692 (majority 0.083)
+fold 4 B: 506 clips in 52 groups; probe acc 0.599 (majority 0.083)
+fold 4 C: 506 clips in 52 groups; probe acc 0.563 (majority 0.083)
+fold 4 C head training-batch group acc by step: 500:0.08(lam 0.0), 1000:0.16(lam 0.0), 1500:0.20(lam 0.0), 2000:0.24(lam 0.0), 2500:0.27(lam 0.05), 3000:0.28(lam 0.1), 3500:0.28(lam 0.1), 4000:0.29(lam 0.1), 4500:0.28(lam 0.1), 5000:0.29(lam 0.1), 5500:0.29(lam 0.1), 6000:0.32(lam 0.1)

@@ -1,0 +1,29 @@
+S7c category macro-F1 0.655 acc 0.858
+class                    n    F1  AUROC    AP bestF1  top1  top2  top3 medrank
+autos_vehicles          12 0.750  0.992 0.800  0.857  0.75  0.75  0.92     0.0
+comedy                   6 0.909  0.993 0.841  0.909  0.83  0.83  0.83     0.0
+education             1651 0.944  0.987 0.989  0.949  0.97  0.98  0.99     0.0
+entertainment          181 0.572  0.935 0.666  0.589  0.55  0.71  0.86     0.0
+film_animation          28 0.723  0.976 0.730  0.739  0.61  0.68  0.71     0.0
+howto_style             14 0.417  0.958 0.346  0.455  0.36  0.43  0.43     3.0
+news_politics          113 0.510  0.958 0.582  0.532  0.44  0.56  0.62     1.0
+nonprofits_activism     56 0.442  0.921 0.419  0.467  0.45  0.48  0.62     2.0
+people_blogs           363 0.740  0.971 0.841  0.744  0.74  0.87  0.94     0.0
+science_technology     652 0.900  0.982 0.959  0.902  0.88  0.93  0.97     0.0
+sports                  33 0.508  0.970 0.519  0.542  0.45  0.55  0.73     1.0
+travel_events            4 0.444  0.989 0.329  0.571  0.50  0.50  0.50     2.0
+
+entertainment        misclassified   82; true-class prob median 0.115; <0.05: 0.37; winner prob median 0.533
+news_politics        misclassified   63; true-class prob median 0.035; <0.05: 0.54; winner prob median 0.547
+nonprofits_activism  misclassified   31; true-class prob median 0.014; <0.05: 0.84; winner prob median 0.578
+howto_style          misclassified    9; true-class prob median 0.015; <0.05: 0.78; winner prob median 0.540
+sports               misclassified   18; true-class prob median 0.027; <0.05: 0.61; winner prob median 0.556
+people_blogs         misclassified   93; true-class prob median 0.131; <0.05: 0.23; winner prob median 0.527
+dsp_aug12 alone macro-F1 0.5802 raw 0.5717
+tb_x3 alone macro-F1 0.5255 raw 0.527
+tb_abs2 alone macro-F1 0.455 raw 0.4515
+agree dsp/tb 0.834 tb/tbabs 0.885 dsp/tbabs 0.802
+all three wrong 0.101 ; blend wrong but some member right 0.046 ; blend wrong 0.142
+
+errors in groups where >=50% of clips wrong: 0.751 ; groups with >=50% wrong: 190 of 600
+wrong clips sharing their group's most common wrong label (groups with >=2 wrong): 0.716

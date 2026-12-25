@@ -1,0 +1,23 @@
+== 1. alone, seed 42 (category macro-F1, union metric)
+  mil_42 (attention)     pooled 0.4862  folds 0.4989 0.4553 0.4267 0.4847 0.3815
+  milmm_42 (mean+max)    pooled 0.4751  folds 0.4241 0.3968 0.4177 0.5682 0.3431
+
+== 2. blend (language fixed to S7 path)
+  S7                     total 0.7042 lang 0.7781 cat 0.6550  folds 0.7637 0.7197 0.6237 0.7273 0.5343
+  S7 + milmm (4 equal)   total 0.7072 lang 0.7781 cat 0.6599  folds 0.7550 0.7214 0.6189 0.7385 0.5525
+  paired group bootstrap (S7+milmm minus S7): +0.0022 [-0.0056, +0.0119] P=0.620
+  category changes vs S7: 90 of 3113 clips
+  per class: truth n, S7 pred, S7+mm pred, S7 F1, S7+mm F1
+    autos_vehicles          12    12    12  0.750 0.750
+    comedy                   6     5     5  0.909 0.909
+    education             1651  1738  1721  0.944 0.941
+    entertainment          181   165   163  0.572 0.564
+    film_animation          28    19    20  0.723 0.750
+    howto_style             14    10    11  0.417 0.400
+    news_politics          113    83    85  0.510 0.485
+    nonprofits_activism     56    57    61  0.442 0.410
+    people_blogs           363   367   368  0.740 0.720
+    science_technology     652   626   640  0.900 0.893
+    sports                  33    26    24  0.508 0.526
+    travel_events            4     5     3  0.444 0.571
+  without the 29 groups of the four rarest classes: 0.6038 -> 0.6009 (-0.0029)

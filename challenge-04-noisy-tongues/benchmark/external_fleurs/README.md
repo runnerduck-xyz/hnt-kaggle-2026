@@ -1,0 +1,11 @@
+# External language smoke test
+
+The user confirmed organizer approval for an evaluation-only external check. The sample stays in this directory, outside the competition training data and submission bundles. Use it with frozen candidates. Do not use these examples to train, calibrate, or infer anything about the hidden test sources or class proportions.
+
+The source is the [Google FLEURS dataset](https://huggingface.co/datasets/google/fleurs), released under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Credit Google FLEURS and Conneau et al., [FLEURS paper](https://arxiv.org/abs/2205.12446). The original recordings are decoded and saved as WAV. For each language, the script takes the first 12 eligible test recordings in archive order, with distinct sentence IDs within that language and a minimum duration of four seconds. It adds a paired version with deterministic colored noise at 10 dB SNR. The Spanish configuration is Latin American Spanish. The manifest records the source filename, language, sentence ID, duration and local audio SHA-256.
+
+There are 60 source recordings across five languages and 120 scored inputs including the paired noise versions. Sentence IDs do not guarantee separate speakers. FLEURS is short read speech. It has no labels for the competition's topic categories. Scores measure language macro-F1 under this sample and noise perturbation. They cannot estimate the competition's weighted score, support category tuning, or establish a leaderboard gain.
+
+Use `input.csv` for prediction and `manifest.csv` for scoring. Run `score.py` with the saved prediction CSVs as arguments. It checks exact ID coverage and reports macro-F1, per-language F1 and confusion matrices separately for original and noisy clips. The noise copy and its original are paired views of the same recording.
+
+The archived S5 and S7c predictors each scored 120 inputs with zero fallbacks. Language macro-F1 was 0.3036 for both models on the original clips. On the paired noise copies, S5 scored 0.3299 and S7c scored 0.3908. S7c classified two of the twelve noisy Spanish recordings correctly. Neither model recognized any of the twelve Zulu recordings in either condition. These are small-sample diagnostics. See [scores.json](scores.json) for the full results.

@@ -1,0 +1,32 @@
+08:13:01 DSP fold 0 done 37.0
+08:13:40 DSP fold 1 done 75.9
+08:14:14 DSP fold 2 done 110.1
+08:14:51 DSP fold 3 done 147.7
+08:15:27 DSP fold 4 done 183.0
+08:16:01 DSPW fold 0 done 217.3
+08:16:35 DSPW fold 1 done 251.2
+08:17:12 DSPW fold 2 done 288.2
+08:17:49 DSPW fold 3 done 325.0
+08:18:36 DSPW fold 4 done 372.0
+
+== heads alone (category macro-F1 union, S7c language) and fixed blends, all five folds
+  head DSP   total 0.6374 cat 0.5435
+  head DSPW  total 0.6189 cat 0.5128
+  S7c         total 0.7042 cat 0.6550 | folds 0.7637 0.7197 0.6237 0.7273 0.5343 | false education 139
+  blend DSP   total 0.6939 cat 0.6378 | folds 0.7660 0.6907 0.6107 0.7239 0.5219 | false education 136
+  blend DSPW  total 0.6939 cat 0.6378 | folds 0.7562 0.6868 0.6270 0.7252 0.5202 | false education 133
+
+== AP (one-vs-rest on blend scores, pooled OOF) for priority topics
+  S7c         news_politic 0.593 entertainmen 0.669 nonprofits_a 0.409 sports 0.532 howto_style 0.344
+  blend DSP   news_politic 0.599 entertainmen 0.678 nonprofits_a 0.410 sports 0.515 howto_style 0.375
+  blend DSPW  news_politic 0.600 entertainmen 0.685 nonprofits_a 0.424 sports 0.525 howto_style 0.378
+
+blend DSPW - S7c: pooled -0.0103; folds -0.0075 -0.0328 +0.0033 -0.0021 -0.0141 (1/5 up); bootstrap -0.0112 [-0.0269, -0.0006] P 0.040; without 29 rare groups -0.0021; fixed-label category F1 without rare groups -0.0047; changes 108
+
+blend DSPW - blend DSP: pooled +0.0000; folds -0.0098 -0.0039 +0.0163 +0.0013 -0.0017 (2/5 up); bootstrap +0.0004 [-0.0073, +0.0093] P 0.491; without 29 rare groups +0.0261; fixed-label category F1 without rare groups +0.0048; changes 58
+
+blend DSP - S7c: pooled -0.0104; folds +0.0023 -0.0289 -0.0130 -0.0034 -0.0124 (1/5 up); bootstrap -0.0116 [-0.0281, +0.0012] P 0.087; without 29 rare groups -0.0282; fixed-label category F1 without rare groups -0.0095; changes 110
+
+GATE (DSPW blend vs S7c: +.010, P >= .85, >= 4 folds up, positive without rare groups; and beats DSP control): FAIL
+seconds 383.7
+exit 0

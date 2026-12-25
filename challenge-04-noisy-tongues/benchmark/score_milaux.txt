@@ -1,0 +1,28 @@
+== alone, seed 42 (category macro-F1, union metric)
+  mil_42       pooled 0.4862  folds 0.4989 0.4553 0.4267 0.4847 0.3815
+  mil_42               into education: entertainment 40/181, science_technology 44/652, news_politics 28/113; total 112; education recall 0.9406
+  milaux_42    pooled 0.4588  folds 0.4654 0.3836 0.4385 0.6251 0.3501
+  milaux_42            into education: entertainment 40/181, science_technology 44/652, news_politics 27/113; total 111; education recall 0.9346
+
+S7c reconstruction check: tb_x3 equals mean of mil 42/44/45 predictions: True
+
+== fixed blend vs S7c (language fixed to S7 path)
+  S7c                  total 0.7042 lang 0.7781 cat 0.6550  folds 0.7637 0.7197 0.6237 0.7273 0.5343
+  S7c                  into education: entertainment 42/181, science_technology 34/652, news_politics 29/113; total 105; education recall 0.9685
+  S7c with milaux_42   total 0.7000 lang 0.7781 cat 0.6479  folds 0.7587 0.7200 0.6208 0.7182 0.5285
+  S7c with milaux_42   into education: entertainment 40/181, science_technology 35/652, news_politics 29/113; total 104; education recall 0.9673
+  paired group bootstrap (aux - S7c): -0.0043 [-0.0082, -0.0010] P=0.013; category changes 29
+  without the 29 rarest-class groups: 0.6038 -> 0.6000 (-0.0038)
+  per class: truth n | pred S7c, aux | F1 S7c, aux
+    autos_vehicles          12 |    12    12 | 0.750 0.750
+    comedy                   6 |     5     5 | 0.909 0.909
+    education             1651 |  1738  1733 | 0.944 0.944
+    entertainment          181 |   165   165 | 0.572 0.566
+    film_animation          28 |    19    20 | 0.723 0.708
+    howto_style             14 |    10    11 | 0.417 0.400
+    news_politics          113 |    83    87 | 0.510 0.500
+    nonprofits_activism     56 |    57    60 | 0.442 0.431
+    people_blogs           363 |   367   368 | 0.740 0.733
+    science_technology     652 |   626   623 | 0.900 0.897
+    sports                  33 |    26    24 | 0.508 0.491
+    travel_events            4 |     5     5 | 0.444 0.444

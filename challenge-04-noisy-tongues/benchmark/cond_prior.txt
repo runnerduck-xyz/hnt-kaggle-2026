@@ -1,0 +1,33 @@
+chosen tau per outer fold: global [0.2, 0.1, 0.1, 0.2, 0.2]  conditional [0.2, 0.1, 0.1, 0.1, 0.1]
+
+cand                 total    lang     cat  per-fold totals
+S7 (shipped)        0.7042  0.7781  0.6550  0.7637 0.7197 0.6237 0.7273 0.5343
+B nested global     0.6937  0.7781  0.6375  0.7637 0.7084 0.6121 0.7273 0.5343
+S7L nested cond     0.6988  0.7781  0.6460  0.7549 0.7084 0.6128 0.7225 0.5468
+paired S7L - S7 (shipped): -0.0068 [-0.0275, +0.0113] P=0.306
+paired S7L - B nested global: +0.0046 [-0.0051, +0.0154] P=0.763
+category changes S7L vs S7: 49
+
+per class: truth n | pred S7, S7L | F1 S7, S7L
+  autos_vehicles          12 |    12    10 | 0.750 0.818
+  comedy                   6 |     5     3 | 0.909 0.667
+  education             1651 |  1738  1753 | 0.944 0.941
+  entertainment          181 |   165   159 | 0.572 0.576
+  film_animation          28 |    19    18 | 0.723 0.696
+  howto_style             14 |    10     9 | 0.417 0.435
+  news_politics          113 |    83    83 | 0.510 0.480
+  nonprofits_activism     56 |    57    46 | 0.442 0.451
+  people_blogs           363 |   367   380 | 0.740 0.740
+  science_technology     652 |   626   628 | 0.900 0.895
+  sports                  33 |    26    21 | 0.508 0.481
+  travel_events            4 |     5     3 | 0.444 0.571
+
+category F1 by true language: S7 -> S7L
+  ar: 0.6693 -> 0.6572
+  en: 0.4601 -> 0.3974
+  fr: 0.4408 -> 0.5165
+
+sensitivity (weighted S7 -> S7L)
+  without 29 rarest-class groups: 0.6038 -> 0.5996 (-0.0042)
+  without zu groups: 0.7073 -> 0.7019 (-0.0054)
+  without both: 0.6069 -> 0.6027 (-0.0042)

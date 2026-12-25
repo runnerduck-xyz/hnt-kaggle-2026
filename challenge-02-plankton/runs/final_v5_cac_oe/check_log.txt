@@ -1,0 +1,7 @@
+wrote runs/final_v5_cac_oe/pred_full.csv: 3000 rows, unknown share 0.370
+wrote runs/final_v5_cac_oe/pred_shuffled.csv: 3000 rows, unknown share 0.370
+wrote runs/final_v5_cac_oe/pred_half.csv: 1500 rows, unknown share 0.371
+shuffled: 0 mismatches of 3000
+half: 0 mismatches of 1500
+label counts: {0: 207, 1: 178, 2: 102, 3: 121, 4: 92, 5: 181, 6: 207, 7: 142, 8: 89, 9: 93, 10: 129, 11: 123, 12: 135, 13: 92, 14: 1109}
+unknown share 0.370; CHECKS PASSED

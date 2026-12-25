@@ -1,0 +1,24 @@
+{
+ "bundle_sha256": "c4ddb6a1f1dff58888bcc1ff3510e9a27f55ddd5dcc72f108025c3644cf1e7ba",
+ "sha_ok": true,
+ "full": {
+  "exit": 1,
+  "seconds": 10.6,
+  "error_lines": 3,
+  "error_sample": [
+   "Traceback (most recent call last):",
+   "    raise AssertionError(\"Torch not compiled with CUDA enabled\")",
+   "AssertionError: Torch not compiled with CUDA enabled"
+  ]
+ },
+ "half": {
+  "exit": 1,
+  "seconds": 3.9,
+  "error_lines": 3,
+  "error_sample": [
+   "Traceback (most recent call last):",
+   "    raise AssertionError(\"Torch not compiled with CUDA enabled\")",
+   "AssertionError: Torch not compiled with CUDA enabled"
+  ]
+ }
+}

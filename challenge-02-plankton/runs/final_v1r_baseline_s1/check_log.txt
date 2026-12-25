@@ -1,0 +1,7 @@
+wrote runs/final_v1r_baseline_s1/pred_full.csv: 3000 rows, unknown share 0.355
+wrote runs/final_v1r_baseline_s1/pred_shuffled.csv: 3000 rows, unknown share 0.355
+wrote runs/final_v1r_baseline_s1/pred_half.csv: 1500 rows, unknown share 0.355
+shuffled: 0 mismatches of 3000
+half: 0 mismatches of 1500
+label counts: {0: 193, 1: 179, 2: 106, 3: 127, 4: 103, 5: 179, 6: 179, 7: 151, 8: 110, 9: 117, 10: 127, 11: 124, 12: 147, 13: 94, 14: 1064}
+unknown share 0.355; CHECKS PASSED

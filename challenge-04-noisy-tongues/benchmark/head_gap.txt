@@ -1,0 +1,15 @@
+Weights: total = 0.4*L + 0.6*C. One head fixed, the other must reach:
+
+S7c OOF in-sample: L 0.7781 C 0.6550 total 0.7042
+  NT8 minimum (0.75000): category alone 0.7313 (+0.0763); language alone 0.8925 (+0.1144)
+  beat first place (0.77700): category alone 0.7763 (+0.1213); language alone 0.9600 (+0.1819)
+
+S7c OOF nested category: L 0.7781 C 0.6375 total 0.6937
+  NT8 minimum (0.75000): category alone 0.7313 (+0.0938); language alone 0.9188 (+0.1407)
+  beat first place (0.77700): category alone 0.7763 (+0.1388); language alone 0.9863 (+0.2082)
+
+Public scale (head split unknown; gap divided by head weight):
+  NT8 minimum (0.75000): gap +0.15946 from S7c 0.59054; category alone +0.2658 F1, language alone +0.3987 F1, both heads equal +0.1595 F1 each
+  beat first place (0.77700): gap +0.18647 from S7c 0.59054; category alone +0.3108 F1, language alone +0.4662 F1, both heads equal +0.1865 F1 each
+
+OOF-to-public shortfall for S7c: -0.1137 (in-sample OOF 0.7042); S5: -0.0192 (OOF 0.6092)

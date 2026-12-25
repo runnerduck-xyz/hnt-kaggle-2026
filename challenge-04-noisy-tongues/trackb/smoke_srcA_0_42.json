@@ -1,0 +1,1 @@
+{"key": "smoke_srcA_0_42", "variant": "A", "fold": 0, "params": 2565011, "steps": 2500, "T": 500, "K": 4, "B": 8, "seed": 42, "group_classes": 237, "adv": null, "group_head_history": [], "seconds": 233.44792060001055}

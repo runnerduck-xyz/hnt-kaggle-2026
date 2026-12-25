@@ -1,0 +1,23 @@
+S7c total 0.7042 lang 0.7781 cat 0.6550
+
+ARM A nested: total 0.7042 lang 0.7781 cat 0.6550; pooled +0.0000; folds +0.0000 +0.0000 +0.0000 +0.0000 +0.0000 (0/5); bootstrap +0.0000 [+0.0000, +0.0000] P 0.000; without rare groups +0.0000 -> FAIL
+  per-fold picks (delta, (b_es, b_zu)): [(None, (0, 0)), (None, (0, 0)), (None, (0, 0)), (None, (0, 0)), (None, (0, 0))]
+  all-five argmax: total 0.7042 delta None bias (0, 0)
+  appended labels: {} (added, TP)
+  lang pred counts [1499, 1073, 2, 536, 3] es/zu F1 nested [0.364, 0.75]
+
+ARM B nested: total 0.7018 lang 0.7720 cat 0.6550; pooled -0.0024; folds -0.0535 +0.0317 -0.0482 +0.0000 +0.0506 (2/5); bootstrap -0.0026 [-0.0320, +0.0230] P 0.442; without rare groups -0.0024 -> FAIL
+  per-fold picks (delta, (b_es, b_zu)): [(None, (1.5, 0)), (None, (1.5, 0)), (None, (1.5, 0)), (None, (0, 0)), (None, (1.5, 0))]
+  all-five argmax: total 0.7152 delta None bias (1.5, 0)
+  appended labels: {} (added, TP)
+  lang pred counts [1495, 1070, 15, 530, 3] es/zu F1 nested [0.333, 0.75]
+
+ARM AB nested: total 0.7018 lang 0.7720 cat 0.6550; pooled -0.0024; folds -0.0535 +0.0317 -0.0482 +0.0000 +0.0506 (2/5); bootstrap -0.0026 [-0.0320, +0.0230] P 0.442; without rare groups -0.0024 -> FAIL
+  per-fold picks (delta, (b_es, b_zu)): [(None, (1.5, 0)), (None, (1.5, 0)), (None, (1.5, 0)), (None, (0, 0)), (None, (1.5, 0))]
+  all-five argmax: total 0.7152 delta None bias (1.5, 0)
+  appended labels: {} (added, TP)
+  lang pred counts [1495, 1070, 15, 530, 3] es/zu F1 nested [0.333, 0.75]
+
+full-data landscape, arm A (delta: total, cat): {'None': (np.float64(0.7042), np.float64(0.655)), '0.25': (np.float64(0.6923), np.float64(0.6351)), '0.5': (np.float64(0.6762), np.float64(0.6083)), '0.75': (np.float64(0.6631), np.float64(0.5864)), '1': (np.float64(0.6537), np.float64(0.5707)), '1.5': (np.float64(0.6288), np.float64(0.5292)), '2': (np.float64(0.6049), np.float64(0.4894)), '3': (np.float64(0.5713), np.float64(0.4334))}
+full-data landscape, arm B es-only (b_es: total, lang): {0: (np.float64(0.7042), np.float64(0.7781)), 0.25: (np.float64(0.7042), np.float64(0.7781)), 0.5: (np.float64(0.7042), np.float64(0.7781)), 1: (np.float64(0.6998), np.float64(0.7669)), 1.5: (np.float64(0.7152), np.float64(0.8054)), 2: (np.float64(0.676), np.float64(0.7075)), 3: (np.float64(0.5918), np.float64(0.4969))}
+full-data landscape, arm B zu-only (b_zu: total, lang): {0: (np.float64(0.7042), np.float64(0.7781)), 0.25: (np.float64(0.6976), np.float64(0.7614)), 0.5: (np.float64(0.6976), np.float64(0.7614)), 1: (np.float64(0.6922), np.float64(0.7479)), 1.5: (np.float64(0.6788), np.float64(0.7145)), 2: (np.float64(0.652), np.float64(0.6475)), 3: (np.float64(0.6175), np.float64(0.5611))}

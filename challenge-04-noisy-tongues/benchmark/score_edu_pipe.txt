@@ -1,0 +1,11 @@
+cutoff ln(4/3) = 0.28768; clips with an added label: 28 of 3113 (top=education: 1738)
+S7c  total 0.7042 lang 0.7781 cat 0.6550
+S7cE total 0.7042 lang 0.7781 cat 0.6550
+pooled delta -0.0000; folds +0.0007 +0.0024 -0.0010 -0.0010 -0.0013 (2/5 up)
+paired group bootstrap (1000 draws): -0.0001 [-0.0008, +0.0006] P(gain>0) 0.444
+without the 29 rare-category groups: -0.0000
+added labels:
+  news_politics        added    2  TP    1  FP    1  (FP true labels: education 1)
+  entertainment        added    7  TP    2  FP    5  (FP true labels: education 3)
+  science_technology   added   19  TP    5  FP   14  (FP true labels: education 6)
+GATE: FAIL - stop

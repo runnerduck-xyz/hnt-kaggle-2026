@@ -1,0 +1,7 @@
+*.csv
+*.bin
+*.json*
+*.tmp
+*.log
+*.np*
+*.safetensors

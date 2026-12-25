@@ -1,0 +1,10 @@
+#!/bin/bash
+# Env: DATA_DIR (contains test/), TEST_CSV, WEIGHTS_DIR, OUT_CSV
+set -euo pipefail
+HERE="$(cd "$(dirname "$0")" && pwd)"
+export SUB02_WEIGHTS="$WEIGHTS_DIR"
+TMP="$(mktemp -d)"
+python -u "$HERE/code/submission_02/infer.py" "$TEST_CSV" "$DATA_DIR" "$TMP/logits.npz"
+python -u "$HERE/code/aug_dsp/test_logits.py" "$TEST_CSV" "$DATA_DIR" "$WEIGHTS_DIR" "$TMP/aug.npz"
+python -u "$HERE/code/trackb/test_logits.py" "$TEST_CSV" "$DATA_DIR" "$WEIGHTS_DIR" "$TMP/trackb.npz"
+python -u "$HERE/code/submission_02/assemble.py" "$TMP/logits.npz" stack_blend "$OUT_CSV" "$TMP/aug.npz" "$TMP/trackb.npz"

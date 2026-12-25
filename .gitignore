@@ -1,0 +1,34 @@
+# Data and media (competition data is not redistributed)
+data/
+*.zip
+*.png
+*.jpg
+*.jpeg
+*.opus
+*.wav
+*.flac
+
+# Model weights and cached features
+*.safetensors
+*.pt
+*.pth
+*.ckpt
+*.bin
+*.npy
+*.npz
+*.pkl
+*.pickle
+
+# Caches and scratch output
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+cache/
+tmp/
+.pytest_cache/
+.mypy_cache/
+
+# Local environments
+.venv/
+venv/
+.env

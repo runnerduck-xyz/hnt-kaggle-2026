@@ -1,0 +1,7 @@
+S7c: total 0.704248, language 0.778091, category 0.655019
+Median: total 0.639452, language 0.778091, category 0.547026
+Pooled delta -0.064796; folds -0.047316 -0.121356 -0.075395 -0.015747 +0.011868
+Bootstrap mean -0.064549, 90% interval [-0.093709, -0.037463], P(gain) 0.000
+Excluding 29 rare groups -0.047690
+Changed category rows 294
+GATE: FAIL

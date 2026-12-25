@@ -1,0 +1,9 @@
+S7c total, language, category: (np.float64(0.7042477342511366), np.float64(0.7780908519080976), np.float64(0.6550189891464959))
+Focal total, language, category: (np.float64(0.704197275448829), np.float64(0.7780908519080976), np.float64(0.6549348911426499))
+Pooled -0.000050; fold deltas: [np.float64(0.00632), np.float64(0.001478), np.float64(0.001953), np.float64(-0.009504), np.float64(-0.000532)]
+Group bootstrap +0.000185 [-0.003602, +0.004339], P(gain) 0.523
+Without 29 rare-category groups: -0.002832
+news_politics: education corrections 1, regressions 0
+entertainment: education corrections 0, regressions 0
+science_technology: education corrections 0, regressions 0
+GATE: FAIL

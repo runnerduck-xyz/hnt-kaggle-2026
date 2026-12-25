@@ -1,0 +1,59 @@
+
+######## global prior (deployed)
+== folds 1-3 (primary)
+  S7c  pooled total 0.6979 cat 0.6638 | f1 0.7197 f2 0.6237 f3 0.7273
+  E0   pooled total 0.7004 cat 0.6680 | f1 0.7188 f2 0.6226 f3 0.7387
+  E1   pooled total 0.6997 cat 0.6669 | f1 0.7180 f2 0.6228 f3 0.7387
+  E1-E0: pooled -0.0006; per fold -0.0009 +0.0002 +0.0000; folds up 1/3
+  E1-S7c: pooled +0.0019; per fold -0.0017 -0.0009 +0.0114; folds up 1/3
+  E0-S7c: pooled +0.0025; per fold -0.0008 -0.0011 +0.0114; folds up 1/3
+== folds 0,4 (discovery)
+  S7c  pooled total 0.6737 cat 0.5557 | f0 0.7637 f4 0.5343
+  E0   pooled total 0.6740 cat 0.5561 | f0 0.7663 f4 0.5308
+  E1   pooled total 0.6809 cat 0.5677 | f0 0.7723 f4 0.5379
+  E1-E0: pooled +0.0069; per fold +0.0061 +0.0071; folds up 2/2
+  E1-S7c: pooled +0.0072; per fold +0.0086 +0.0037; folds up 2/2
+  E0-S7c: pooled +0.0003; per fold +0.0025 -0.0035; folds up 1/2
+== all five
+  S7c  pooled total 0.7042 cat 0.6550 | f0 0.7637 f1 0.7197 f2 0.6237 f3 0.7273 f4 0.5343
+  E0   pooled total 0.7062 cat 0.6583 | f0 0.7663 f1 0.7188 f2 0.6226 f3 0.7387 f4 0.5308
+  E1   pooled total 0.7079 cat 0.6611 | f0 0.7723 f1 0.7180 f2 0.6228 f3 0.7387 f4 0.5379
+  E1-E0: pooled +0.0017; per fold +0.0061 -0.0009 +0.0002 +0.0000 +0.0071; folds up 3/5
+  E1-S7c: pooled +0.0037; per fold +0.0086 -0.0017 -0.0009 +0.0114 +0.0037; folds up 3/5
+  E0-S7c: pooled +0.0020; per fold +0.0025 -0.0008 -0.0011 +0.0114 -0.0035; folds up 2/5
+
+ITEM-1 RULE (folds 1-3: E1 > E0 pooled, E1 > S7c pooled, E1 > S7c on >= 2 of 3 folds): STOP E1 (-0.0006, +0.0019, 1/3)
+
+== plan item 4 gate, all five folds, global prior
+  E1 - S7c: pooled +0.0037; bootstrap +0.0037 [+0.0005, +0.0075] P 0.972; folds +0.0086 -0.0017 -0.0009 +0.0114 +0.0037 (3/5 up, worst -0.0017); without 29 rare groups +0.0012; fixed-label cat F1 without rare groups +0.0028; changes 22 -> FAIL
+    corrections 3 in 3 groups (education 1, news_politics 1, nonprofits_activism 1); regressions 4 in 4 groups (education 1, entertainment 1, people_blogs 1, science_technology 1)
+  E0 - S7c: pooled +0.0020; bootstrap +0.0021 [-0.0020, +0.0062] P 0.800; folds +0.0025 -0.0008 -0.0011 +0.0114 -0.0035 (2/5 up, worst -0.0035); without 29 rare groups +0.0004; fixed-label cat F1 without rare groups +0.0009; changes 22 -> FAIL
+    corrections 5 in 4 groups (news_politics 1, nonprofits_activism 1, people_blogs 3); regressions 4 in 4 groups (education 1, people_blogs 1, science_technology 1, sports 1)
+
+######## training-fold priors (sensitivity)
+== folds 1-3 (primary)
+  S7c  pooled total 0.6985 cat 0.6649 | f1 0.7214 f2 0.6236 f3 0.7273
+  E0   pooled total 0.7006 cat 0.6684 | f1 0.7214 f2 0.6230 f3 0.7363
+  E1   pooled total 0.7000 cat 0.6674 | f1 0.7205 f2 0.6228 f3 0.7371
+  E1-E0: pooled -0.0006; per fold -0.0009 -0.0002 +0.0008; folds up 1/3
+  E1-S7c: pooled +0.0015; per fold -0.0009 -0.0008 +0.0098; folds up 1/3
+  E0-S7c: pooled +0.0021; per fold +0.0000 -0.0007 +0.0090; folds up 1/3
+== folds 0,4 (discovery)
+  S7c  pooled total 0.6737 cat 0.5557 | f0 0.7637 f4 0.5343
+  E0   pooled total 0.6772 cat 0.5615 | f0 0.7694 f4 0.5311
+  E1   pooled total 0.6813 cat 0.5685 | f0 0.7734 f4 0.5379
+  E1-E0: pooled +0.0042; per fold +0.0040 +0.0068; folds up 2/2
+  E1-S7c: pooled +0.0077; per fold +0.0096 +0.0037; folds up 2/2
+  E0-S7c: pooled +0.0035; per fold +0.0056 -0.0032; folds up 1/2
+== all five
+  S7c  pooled total 0.7045 cat 0.6555 | f0 0.7637 f1 0.7214 f2 0.6236 f3 0.7273 f4 0.5343
+  E0   pooled total 0.7071 cat 0.6597 | f0 0.7694 f1 0.7214 f2 0.6230 f3 0.7363 f4 0.5311
+  E1   pooled total 0.7079 cat 0.6611 | f0 0.7734 f1 0.7205 f2 0.6228 f3 0.7371 f4 0.5379
+  E1-E0: pooled +0.0008; per fold +0.0040 -0.0009 -0.0002 +0.0008 +0.0068; folds up 3/5
+  E1-S7c: pooled +0.0034; per fold +0.0096 -0.0009 -0.0008 +0.0098 +0.0037; folds up 3/5
+  E0-S7c: pooled +0.0026; per fold +0.0056 +0.0000 -0.0007 +0.0090 -0.0032; folds up 2/5
+
+== standalone category macro-F1 (raw argmax, diagnostic)
+  mil_42 f0 0.4989 f1 0.4553 f2 0.4267 f3 0.4847 f4 0.3815 | pooled 0.4862
+  E0     f0 0.4970 f1 0.4305 f2 0.3672 f3 0.5195 f4 0.4256 | pooled 0.4540
+  E1     f0 0.4939 f1 0.4358 f2 0.4069 f3 0.5476 f4 0.4086 | pooled 0.4773

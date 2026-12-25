@@ -1,0 +1,87 @@
+== totals on pooled grouped OOF (3113 clips, 600 proxy groups)
+cand           total    lang     cat   per-fold totals
+S5            0.6092  0.6270  0.5973   0.6791 0.5830 0.6096 0.5910 0.5022
+S6            0.6204  0.6270  0.6160   0.6876 0.5931 0.6133 0.5804 0.5490
+S6+lang_tau   0.6808  0.7781  0.6160   0.7692 0.6748 0.6137 0.6597 0.5480
+S6+cat_tau    0.6438  0.6270  0.6550   0.6821 0.6379 0.6233 0.6481 0.5353
+S7            0.7042  0.7781  0.6550   0.7637 0.7197 0.6237 0.7273 0.5343
+
+== paired group bootstrap vs S6 (1000 resamples of the 600 proxy groups): mean, 5%, 95%, P(gain>0)
+S5           -0.0106 [-0.0227, +0.0027] P=0.094
+S6+lang_tau  +0.0588 [+0.0011, +0.0812] P=0.985
+S6+cat_tau   +0.0245 [-0.0009, +0.0474] P=0.937
+S7           +0.0832 [+0.0319, +0.1217] P=0.999
+S7 vs S5     +0.0938 [+0.0408, +0.1331] P=1.000
+
+== language per class (truth n, predicted n, TP, FP, FN, F1)
+S6
+  ar  n= 1454 pred= 1527 tp= 1407 fp= 120 fn=  47 f1=0.944
+  en  n= 1064 pred= 1075 tp=  993 fp=  82 fn=  71 f1=0.928
+  es  n=    9 pred=    2 tp=    2 fp=   0 fn=   7 f1=0.364
+  fr  n=  581 pred=  509 tp=  490 fp=  19 fn=  91 f1=0.899
+  zu  n=    5 pred=    0 tp=    0 fp=   0 fn=   5 f1=0.000
+S7/lang_tau
+  ar  n= 1454 pred= 1499 tp= 1394 fp= 105 fn=  60 f1=0.944
+  en  n= 1064 pred= 1073 tp=  994 fp=  79 fn=  70 f1=0.930
+  es  n=    9 pred=    2 tp=    2 fp=   0 fn=   7 f1=0.364
+  fr  n=  581 pred=  536 tp=  504 fp=  32 fn=  77 f1=0.902
+  zu  n=    5 pred=    3 tp=    3 fp=   0 fn=   2 f1=0.750
+
+== category per class (truth n, predicted n, TP, FP, FN, F1)
+S6
+  autos_vehicles       n=   12 pred=    9 tp=    9 fp=   0 fn=   3 f1=0.857
+  comedy               n=    6 pred=    1 tp=    1 fp=   0 fn=   5 f1=0.286
+  education            n= 1651 pred= 1772 tp= 1604 fp= 168 fn=  47 f1=0.937
+  entertainment        n=  181 pred=  150 tp=   96 fp=  54 fn=  85 f1=0.580
+  film_animation       n=   28 pred=   17 tp=   16 fp=   1 fn=  12 f1=0.711
+  howto_style          n=   14 pred=    7 tp=    4 fp=   3 fn=  10 f1=0.381
+  news_politics        n=  113 pred=   80 tp=   47 fp=  33 fn=  66 f1=0.487
+  nonprofits_activism  n=   56 pred=   43 tp=   22 fp=  21 fn=  34 f1=0.444
+  people_blogs         n=  363 pred=  378 tp=  273 fp= 105 fn=  90 f1=0.737
+  science_technology   n=  652 pred=  635 tp=  573 fp=  62 fn=  79 f1=0.890
+  sports               n=   33 pred=   18 tp=   13 fp=   5 fn=  20 f1=0.510
+  travel_events        n=    4 pred=    3 tp=    2 fp=   1 fn=   2 f1=0.571
+S7/cat_tau
+  autos_vehicles       n=   12 pred=   12 tp=    9 fp=   3 fn=   3 f1=0.750
+  comedy               n=    6 pred=    5 tp=    5 fp=   0 fn=   1 f1=0.909
+  education            n= 1651 pred= 1738 tp= 1599 fp= 139 fn=  52 f1=0.944
+  entertainment        n=  181 pred=  165 tp=   99 fp=  66 fn=  82 f1=0.572
+  film_animation       n=   28 pred=   19 tp=   17 fp=   2 fn=  11 f1=0.723
+  howto_style          n=   14 pred=   10 tp=    5 fp=   5 fn=   9 f1=0.417
+  news_politics        n=  113 pred=   83 tp=   50 fp=  33 fn=  63 f1=0.510
+  nonprofits_activism  n=   56 pred=   57 tp=   25 fp=  32 fn=  31 f1=0.442
+  people_blogs         n=  363 pred=  367 tp=  270 fp=  97 fn=  93 f1=0.740
+  science_technology   n=  652 pred=  626 tp=  575 fp=  51 fn=  77 f1=0.900
+  sports               n=   33 pred=   26 tp=   15 fp=  11 fn=  18 f1=0.508
+  travel_events        n=    4 pred=    5 tp=    2 fp=   3 fn=   2 f1=0.444
+
+== language sensitivity: drop each proxy group containing zu (or es) in turn; language-only tau effect
+  drop zu group 597 (2 zu clips, 0 found by tau): lang F1 0.6272 -> 0.8283 (+0.2011); weighted +0.0804
+  drop zu group 598 (1 zu clips, 1 found by tau): lang F1 0.6271 -> 0.7614 (+0.1343); weighted +0.0537
+  drop zu group 599 (1 zu clips, 1 found by tau): lang F1 0.6271 -> 0.7614 (+0.1343); weighted +0.0537
+  drop zu group 600 (1 zu clips, 1 found by tau): lang F1 0.6271 -> 0.7614 (+0.1343); weighted +0.0537
+  drop ALL 4 zu groups: lang F1 0.7843 -> 0.7853 (+0.0010); weighted +0.0004
+  drop es group 454 (1 es clips, 1 found by tau): lang F1 0.5988 -> 0.7498 (+0.1511); weighted +0.0604
+  drop es group 455 (1 es clips, 1 found by tau): lang F1 0.5988 -> 0.7498 (+0.1511); weighted +0.0604
+  drop es group 456 (4 es clips, 0 found by tau): lang F1 0.6689 -> 0.8200 (+0.1511); weighted +0.0604
+  drop es group 457 (1 es clips, 0 found by tau): lang F1 0.6344 -> 0.7855 (+0.1511); weighted +0.0604
+  drop es group 458 (1 es clips, 0 found by tau): lang F1 0.6345 -> 0.7855 (+0.1511); weighted +0.0604
+  drop es group 459 (1 es clips, 0 found by tau): lang F1 0.6344 -> 0.7855 (+0.1511); weighted +0.0604
+  drop ALL 6 es groups: lang F1 0.6937 -> 0.8825 (+0.1888); weighted +0.0755
+
+== category tau effect per fold (category F1 S6 -> cat_tau)
+  fold 0: 0.6558 -> 0.6467
+  fold 1: 0.6208 -> 0.6955
+  fold 2: 0.5147 -> 0.5313
+  fold 3: 0.5947 -> 0.7074
+  fold 4: 0.4450 -> 0.4222
+
+== category sensitivity: drop all proxy groups of one rare class; category-only tau effect
+  drop  6 comedy groups (6 clips): cat F1 0.6465 -> 0.6321 (-0.0144); weighted -0.0087
+  drop  4 travel_events groups (4 clips): cat F1 0.5686 -> 0.6182 (+0.0496); weighted +0.0297
+  drop  8 autos_vehicles groups (12 clips): cat F1 0.5943 -> 0.5927 (-0.0016); weighted -0.0010
+  drop 11 howto_style groups (14 clips): cat F1 0.5856 -> 0.6215 (+0.0359); weighted +0.0215
+  drop  8 film_animation groups (28 clips): cat F1 0.5574 -> 0.5958 (+0.0383); weighted +0.0230
+  drop 23 sports groups (33 clips): cat F1 0.5756 -> 0.6148 (+0.0392); weighted +0.0235
+  drop all 29 groups of the four rarest classes: cat F1 0.5323 -> 0.4874 (-0.0449)
+  (reference) cat_tau paired vs S6 on all groups: +0.0245 [-0.0009, +0.0474] P=0.937

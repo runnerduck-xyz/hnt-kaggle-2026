@@ -1,0 +1,12 @@
+# Normalize line endings: LF in the repository, platform-native on checkout.
+* text=auto
+*.sh text eol=lf
+*.py text eol=lf
+*.md text eol=lf
+*.safetensors binary
+*.npy binary
+*.npz binary
+*.zip binary
+*.png binary
+*.opus binary
+*.wav binary

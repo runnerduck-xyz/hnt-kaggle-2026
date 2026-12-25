@@ -1,0 +1,4 @@
+pilot: 24 rows, 0 different from frozen S7c (language: 0, category: 0)
+pilot_half: 12 rows, 0 different from frozen S7c (language: 0, category: 0)
+  CPU shuffled subset vs CPU 24-row run: 0 mismatches
+edge: 12 rows, 0 different from frozen S7c (language: 0, category: 0)

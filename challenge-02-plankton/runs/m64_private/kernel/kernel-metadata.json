@@ -1,0 +1,13 @@
+{
+  "id": "runnerduckk/plankton-m64-private-replay",
+  "title": "Plankton m64 private replay",
+  "code_file": "check.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": true,
+  "enable_gpu": false,
+  "enable_internet": false,
+  "dataset_sources": ["runnerduckk/plankton-m64-private-bundle"],
+  "competition_sources": ["hnt-2026-plankton"],
+  "kernel_sources": []
+}

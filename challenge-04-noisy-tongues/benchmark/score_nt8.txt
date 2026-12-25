@@ -1,0 +1,33 @@
+Screen folds [0, 4]: 1245 held-out clips, language fixed to S7c path
+
+== alone (category head only, S7c language)
+  mil_42                 pooled total 0.5978 lang 0.8507 cat 0.4291 | fold 0 total 0.6751 cat 0.4989 | fold 4 total 0.5099 cat 0.3815
+  mil_42                 into education: entertainment 27/102, science_technology 18/137, news_politics 0/38; total 45; education recall 0.9439
+  nt8_42                 pooled total 0.4672 lang 0.8507 cat 0.2115 | fold 0 total 0.5206 cat 0.2414 | fold 4 total 0.3924 cat 0.1857
+  nt8_42                 into education: entertainment 17/102, science_technology 6/137, news_politics 0/38; total 23; education recall 0.6375
+
+== fixed blend vs S7c
+  S7c                    pooled total 0.6737 lang 0.8507 cat 0.5557 | fold 0 total 0.7637 cat 0.6467 | fold 4 total 0.5343 cat 0.4222
+  S7c                    into education: entertainment 26/102, science_technology 18/137, news_politics 0/38; total 44; education recall 0.9765
+  S7c with nt8 for mil_42 pooled total 0.6791 lang 0.8507 cat 0.5646 | fold 0 total 0.7675 cat 0.6529 | fold 4 total 0.5312 cat 0.4171
+  S7c with nt8 for mil_42 into education: entertainment 25/102, science_technology 18/137, news_politics 0/38; total 43; education recall 0.9752
+  weighted gain per fold: fold 0 +0.0038, fold 4 -0.0030; pooled +0.0054; category changes 15
+
+Sensitivity: without the 29 rare-category groups (1234 clips, 8 labels present): category macro-F1 S7c 0.6875 vs NT8 blend 0.6735 (-0.0140)
+Paired group bootstrap over screen-fold groups (1000 draws): mean +0.0037 [-0.0094, +0.0228] P(gain) 0.662
+
+GATE (both folds up, pooled >= +0.010, sensitivity category gain > 0): FAIL - stop
+
+Per class (screen folds): truth n | pred S7c, NT8 blend
+  autos_vehicles           4 |     4     3
+  comedy                   1 |     0     0
+  education              767 |   806   803
+  entertainment          102 |    94    94
+  film_animation           6 |     3     4
+  howto_style              4 |     3     2
+  news_politics           38 |    25    27
+  nonprofits_activism     39 |    36    44
+  people_blogs           133 |   140   135
+  science_technology     137 |   123   123
+  sports                  12 |     8     8
+  travel_events            2 |     3     2

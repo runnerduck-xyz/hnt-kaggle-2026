@@ -1,0 +1,19 @@
+train images 4800, device cuda, config {'widths': [32, 64, 128, 256], 'blocks': [2, 2, 2, 2], 'loss': 'ce', 'gem': False, 'oe': 0.5, 'size': 224, 'epochs': 80, 'bs': 64, 'lr': 0.1, 'wd': 0.0005, 'label_smoothing': 0.0, 'method': 'rel_maha+entropy', 'q': 0.92, 'balanced': False, 'crop': 160, 'bgsub': True}
+epoch 1/80 loss 3.7373 (19s)
+epoch 10/80 loss 2.7641 (237s)
+epoch 20/80 loss 2.0100 (479s)
+epoch 30/80 loss 1.8003 (670s)
+epoch 40/80 loss 1.6758 (873s)
+epoch 50/80 loss 1.5772 (1079s)
+epoch 60/80 loss 1.5224 (1303s)
+epoch 70/80 loss 1.4008 (1571s)
+epoch 80/80 loss 1.3718 (1797s)
+saved runs\final_v12_crop160_bgsub\weights\model.safetensors: 2,939,603 values, train acc (TTA) 0.9910, threshold 0.90050 (rel_maha+entropy q=0.92)
+wrote runs/final_v12_crop160_bgsub/pred_full.csv: 3000 rows, unknown share 0.378
+wrote runs/final_v12_crop160_bgsub/pred_shuffled.csv: 3000 rows, unknown share 0.378
+wrote runs/final_v12_crop160_bgsub/pred_half.csv: 1500 rows, unknown share 0.376
+shuffled: 0 mismatches of 3000
+half: 0 mismatches of 1500
+label counts: {0: 174, 1: 162, 2: 109, 3: 126, 4: 93, 5: 176, 6: 176, 7: 147, 8: 97, 9: 119, 10: 131, 11: 126, 12: 144, 13: 85, 14: 1135}
+unknown share 0.378; CHECKS PASSED
+bundle sha256 91f47ace9fd4b86847a8b6f717026c656d5f52aa477b6458ed24b3bce2612932

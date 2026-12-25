@@ -1,0 +1,29 @@
+{
+  "archive": "C:\\Users\\iiiss\\Desktop\\HNT\\Challenge 2\\runs\\final_v1r_baseline_s1\\bundle.zip",
+  "sha256": "00dca991515409f7dc00b580e66f41ee47ccfa7a1e8b699b70d2694b73bf1405",
+  "n_values": 2939603,
+  "runs": {
+    "full": {
+      "rows": 3000,
+      "seconds": 36.0,
+      "csv_sha256": "5fe0db1492bc2596c1d95f55a3deef60d91707a1dd7a4ef3cb2648f4406f24b0",
+      "log_flags": [],
+      "mismatches": 0
+    },
+    "shuffled": {
+      "rows": 3000,
+      "seconds": 30.44,
+      "csv_sha256": "a6b780bfd7d24a20f3af8ec1473c5b7a269a5815a0acea4982f4e49b0ba26b55",
+      "log_flags": [],
+      "mismatches": 0
+    },
+    "half": {
+      "rows": 1500,
+      "seconds": 18.19,
+      "csv_sha256": "ca61a7668e2e018d6eb9fa10663c2a9848a6be3d90d408394089fcbc53703e6a",
+      "log_flags": [],
+      "mismatches": 0
+    }
+  },
+  "matched_reference": "runs\\final_v1r_baseline_s1\\pred_full.csv"
+}

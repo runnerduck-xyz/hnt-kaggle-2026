@@ -1,0 +1,32 @@
+{
+ "data_dir": "../../data",
+ "out_dir": "../runs/splitA",
+ "cache_dir": "../cache",
+ "seed": 0,
+ "epochs": 50,
+ "bs": 128,
+ "lr": 0.1,
+ "wd": 0.0005,
+ "ls": 0.0,
+ "val_frac": 0.2,
+ "holdout_classes": "1,4,12",
+ "subset": 0,
+ "widths": "32,64,128,256",
+ "balance_pow": 0.5,
+ "ema": 0.996,
+ "known_classes": [
+  0,
+  2,
+  3,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11,
+  13
+ ],
+ "train_time_s": 2144.2713689804077,
+ "values": 2811435
+}

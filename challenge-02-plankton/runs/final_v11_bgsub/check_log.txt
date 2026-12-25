@@ -1,0 +1,7 @@
+wrote runs/final_v11_bgsub/pred_full.csv: 3000 rows, unknown share 0.338
+wrote runs/final_v11_bgsub/pred_shuffled.csv: 3000 rows, unknown share 0.338
+wrote runs/final_v11_bgsub/pred_half.csv: 1500 rows, unknown share 0.333
+shuffled: 0 mismatches of 3000
+half: 0 mismatches of 1500
+label counts: {0: 186, 1: 172, 2: 109, 3: 143, 4: 101, 5: 174, 6: 183, 7: 145, 8: 120, 9: 142, 10: 138, 11: 122, 12: 150, 13: 101, 14: 1014}
+unknown share 0.338; CHECKS PASSED

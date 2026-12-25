@@ -1,0 +1,6 @@
+# Python 3.11
+numpy==2.0.1
+Pillow==12.3.0
+safetensors==0.8.0
+torch==2.5.0
+scipy==1.17.1  # only for optional rescue.py branches; not on the R2 inference path

@@ -1,0 +1,11 @@
+train images 4800, device cuda, config {'widths': [32, 64, 128, 256], 'blocks': [2, 2, 2, 2], 'loss': 'ce', 'gem': False, 'oe': 0.5, 'size': 224, 'epochs': 80, 'bs': 64, 'lr': 0.1, 'wd': 0.0005, 'label_smoothing': 0.0, 'method': 'rel_maha+entropy', 'q': 0.92, 'balanced': True}
+epoch 1/80 loss 3.7658 (2010s)
+epoch 10/80 loss 2.4723 (2333s)
+epoch 20/80 loss 1.9587 (2628s)
+epoch 30/80 loss 1.7906 (2843s)
+epoch 40/80 loss 1.6772 (3088s)
+epoch 50/80 loss 1.5660 (3331s)
+epoch 60/80 loss 1.5093 (3568s)
+epoch 70/80 loss 1.4111 (3750s)
+epoch 80/80 loss 1.3788 (3954s)
+saved runs\final_v4_bal\weights\model.safetensors: 2,939,603 values, train acc (TTA) 0.9931, threshold 0.89055 (rel_maha+entropy q=0.92)

@@ -1,0 +1,9 @@
+++ dirname runs/bench_v1_v11.sh
++ cd runs/..
++ PY=/c/Users/iiiss/anaconda3/envs/lawly/python.exe
++ tasklist //FI 'PID eq 29492'
++ grep -q 29492
++ sleep 30
++ tasklist //FI 'PID eq 29492'
++ grep -q 29492
++ sleep 30

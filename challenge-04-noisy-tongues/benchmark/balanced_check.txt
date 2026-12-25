@@ -1,0 +1,46 @@
+
+== natural  (total, language, category; public where known)
+  S2           0.5638  lang 0.6270  cat 0.5216  public 0.5046
+  S3           0.5781  lang 0.6270  cat 0.5454  public 0.53999
+  S4           0.6065  lang 0.6270  cat 0.5928  public 0.58134
+  S5           0.6092  lang 0.6270  cat 0.5973  public 0.58999
+  S6           0.6204  lang 0.6270  cat 0.6160  public -
+  S6+lang tau  0.6808  lang 0.7781  cat 0.6160  public -
+  S6+cat tau   0.6438  lang 0.6270  cat 0.6550  public -
+  S7c          0.7042  lang 0.7781  cat 0.6550  public 0.59054
+
+== per-head balanced  (total, language, category; public where known)
+  S2           0.4563  lang 0.5081  cat 0.4217  public 0.5046
+  S3           0.4641  lang 0.5081  cat 0.4347  public 0.53999
+  S4           0.4931  lang 0.5081  cat 0.4831  public 0.58134
+  S5           0.4952  lang 0.5081  cat 0.4865  public 0.58999
+  S6           0.4993  lang 0.5081  cat 0.4935  public -
+  S6+lang tau  0.5854  lang 0.7234  cat 0.4935  public -
+  S6+cat tau   0.5490  lang 0.5081  cat 0.5762  public -
+  S7c          0.6351  lang 0.7234  cat 0.5762  public 0.59054
+
+== both by category balance  (total, language, category; public where known)
+  S2           0.4829  lang 0.5747  cat 0.4217  public 0.5046
+  S3           0.4907  lang 0.5747  cat 0.4347  public 0.53999
+  S4           0.5197  lang 0.5747  cat 0.4831  public 0.58134
+  S5           0.5218  lang 0.5747  cat 0.4865  public 0.58999
+  S6           0.5260  lang 0.5747  cat 0.4935  public -
+  S6+lang tau  0.5979  lang 0.7545  cat 0.4935  public -
+  S6+cat tau   0.5756  lang 0.5747  cat 0.5762  public -
+  S7c          0.6475  lang 0.7545  cat 0.5762  public 0.59054
+
+== both by language balance  (total, language, category; public where known)
+  S2           0.4362  lang 0.5081  cat 0.3883  public 0.5046
+  S3           0.4727  lang 0.5081  cat 0.4491  public 0.53999
+  S4           0.4927  lang 0.5081  cat 0.4823  public 0.58134
+  S5           0.4989  lang 0.5081  cat 0.4927  public 0.58999
+  S6           0.5095  lang 0.5081  cat 0.5104  public -
+  S6+lang tau  0.5956  lang 0.7234  cat 0.5104  public -
+  S6+cat tau   0.5355  lang 0.5081  cat 0.5538  public -
+  S7c          0.6217  lang 0.7234  cat 0.5538  public 0.59054
+
+== agreement with public over S2, S3, S4, S5, S7c
+  natural                    Spearman +1.00  Pearson +0.717  S7c - S5 +0.0950 (public +0.0006)  mean OOF-public gap +0.0511
+  per-head balanced          Spearman +1.00  Pearson +0.628  S7c - S5 +0.1399 (public +0.0006)  mean OOF-public gap -0.0525
+  both by category balance   Spearman +1.00  Pearson +0.644  S7c - S5 +0.1257 (public +0.0006)  mean OOF-public gap -0.0288
+  both by language balance   Spearman +1.00  Pearson +0.714  S7c - S5 +0.1228 (public +0.0006)  mean OOF-public gap -0.0569

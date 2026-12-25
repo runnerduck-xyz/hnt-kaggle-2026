@@ -1,0 +1,11 @@
+reproduction: S7c rebuilt from re-encoded all-crop logits equals saved S7c predictions on 3113/3113 clips; max |tb_x3 diff| 0.00e+00, max |tb_abs2 diff| 0.00e+00
+S7c   total 0.7042 lang 0.7781 cat 0.6550
+S7cG4 total 0.6963 lang 0.7781 cat 0.6418
+per fold S7c -> S7cG4: f0 0.7637 -> 0.7545 (-0.0092); f1 0.7197 -> 0.7153 (-0.0044); f2 0.6237 -> 0.6105 (-0.0132); f3 0.7273 -> 0.7239 (-0.0033); f4 0.5343 -> 0.5152 (-0.0191)  [0/5 up]
+pooled delta -0.0079; paired group bootstrap (1000) -0.0089 [-0.0212, +0.0025] P(gain>0) 0.099
+without the 29 rare-category groups: -0.0281; category changes 46
+crop counts: min 1 median 14 max 17; clips with < 4 crops 89
+  short (<= 13 crops)    n 1136: S7c 0.6482 -> 0.6374 (-0.0107); correct cat 910 -> 904
+  middle                 n 1006: S7c 0.7027 -> 0.7009 (-0.0017); correct cat 893 -> 893
+  long (> 15 crops)      n  971: S7c 0.7162 -> 0.6987 (-0.0175); correct cat 868 -> 863
+GATE: FAIL

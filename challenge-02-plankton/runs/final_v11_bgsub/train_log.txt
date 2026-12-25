@@ -1,0 +1,11 @@
+train images 4800, device cuda, config {'widths': [32, 64, 128, 256], 'blocks': [2, 2, 2, 2], 'loss': 'ce', 'gem': False, 'oe': 0.5, 'size': 224, 'epochs': 80, 'bs': 64, 'lr': 0.1, 'wd': 0.0005, 'label_smoothing': 0.0, 'method': 'rel_maha+entropy', 'q': 0.92, 'balanced': False, 'bgsub': True}
+epoch 1/80 loss 3.7695 (17s)
+epoch 10/80 loss 2.9633 (159s)
+epoch 20/80 loss 2.2959 (321s)
+epoch 30/80 loss 2.0159 (484s)
+epoch 40/80 loss 1.9046 (647s)
+epoch 50/80 loss 1.7408 (810s)
+epoch 60/80 loss 1.6602 (973s)
+epoch 70/80 loss 1.5042 (1136s)
+epoch 80/80 loss 1.4422 (1299s)
+saved /content/drive/MyDrive/hnt_v7_outputs/final_v11_bgsub/weights/model.safetensors: 2,939,603 values, train acc (TTA) 0.9831, threshold 0.90299 (rel_maha+entropy q=0.92)

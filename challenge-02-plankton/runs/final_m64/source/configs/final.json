@@ -1,0 +1,25 @@
+{
+  "widths": [
+    32,
+    64,
+    128,
+    256
+  ],
+  "blocks": [
+    2,
+    2,
+    2,
+    2
+  ],
+  "loss": "ce",
+  "gem": false,
+  "oe": 0.5,
+  "size": 224,
+  "epochs": 80,
+  "bs": 64,
+  "lr": 0.1,
+  "wd": 0.0005,
+  "label_smoothing": 0.0,
+  "method": "rel_maha+entropy+m64",
+  "q": 0.92
+}
